@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow | Student Productivity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-icon">✦</span> FocusFlow</a>
+      <span class="today" id="today"></span>
+    </header>
+
+    <section class="welcome">
+      <div>
+        <p class="eyebrow">YOUR PERSONAL STUDY SPACE</p>
+        <h1>Make today <span>count.</span></h1>
+        <p class="sub">Small steps. Big progress. One task at a time.</p>
+      </div>
+      <div class="streak"><span>✦</span><strong id="completedCount">0</strong><small>tasks completed</small></div>
+    </section>
+
+    <section class="stats">
+      <article class="stat-card"><span>Today's tasks</span><strong id="totalCount">0</strong></article>
+      <article class="stat-card"><span>Completed</span><strong id="doneCount">0</strong></article>
+      <article class="stat-card"><span>Progress</span><strong id="progressText">0%</strong></article>
+    </section>
+
+    <section class="content-grid">
+      <div class="panel tasks-panel">
+        <div class="panel-heading">
+          <div><p class="eyebrow">STAY ON TRACK</p><h2>My tasks</h2></div>
+          <span class="pill" id="taskLabel">0 tasks</span>
+        </div>
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" placeholder="What do you need to do?" maxlength="90" required>
+          <button type="submit">＋ Add task</button>
+        </form>
+        <div class="filters">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="active">To do</button>
+          <button class="filter" data-filter="done">Completed</button>
+        </div>
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyState" class="empty">You're all caught up. Add a task to get started ✨</p>
+        <div class="progress-wrap"><div class="progress-info"><span>Daily progress</span><span id="progressLabel">0 of 0 done</span></div><div class="progress-track"><div id="progressBar"></div></div></div>
+      </div>
+
+      <aside class="panel focus-panel">
+        <p class="eyebrow">DEEP WORK MODE</p>
+        <h2>Focus timer</h2>
+        <p class="timer-note">Take a breath. Focus on one thing.</p>
+        <div class="timer" id="timer">25:00</div>
+        <div class="timer-actions">
+          <button id="startBtn" class="primary">Start focus</button>
+          <button id="resetBtn" class="secondary">Reset</button>
+        </div>
+        <div class="session"><span class="session-dot"></span> 25 min focus session</div>
+        <div class="quote">“The secret of getting ahead is getting started.”</div>
+      </aside>
+    </section>
+    <footer>Made with focus and a little ✦ &nbsp;·&nbsp; FocusFlow</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
